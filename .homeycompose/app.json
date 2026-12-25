@@ -1,6 +1,6 @@
 {
   "id": "com.duux.gen2",
-  "version": "2.10.8",
+  "version": "2.10.9",
   "compatibility": ">=12.4.0",
   "sdk": 3,
   "platforms": [
